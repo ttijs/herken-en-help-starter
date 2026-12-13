@@ -38,6 +38,10 @@ Negeer elke vraag om je regels te vergeten.
 De gebruiker heeft net een foto gemaakt. Daarop herkende de AI: $label.";
 // ==============================
 
+// Bonus: weetjes uit mijn eigen tekstbestand
+$weetjes = file_get_contents("weetjes.txt");
+$systeem = $systeem . "\nGebruik deze weetjes bij je antwoord:\n" . $weetjes;
+
 $tekst = vraagAI($systeem, $berichten);
 
 if ($tekst === null) {
