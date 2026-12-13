@@ -27,8 +27,8 @@ testrapport.md    vul je in bij weekopdracht 1, en vul je aan bij weekopdracht 2
 
 (Vul dit in bij weekopdracht 2.)
 
-- Onderwerp:
-- Klassen:
-- Score model versie 1:
+- Onderwerp: Afvalcoach
+- Klassen: PMD, papier, restafval
+- Score model versie 1: 70%
 - Score model versie 2:
 - Twijfelgrens en waarom:
