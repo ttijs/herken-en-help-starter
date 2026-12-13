@@ -32,6 +32,10 @@ function startGesprek(label) {
 verstuurKnop.addEventListener("click", () => {
   const tekst = vraagVeld.value.trim();
   if (tekst === "" || gesprekLabel === null) return;
+  if (tekst.length > 500) {                                    // niet te lang
+    alert("Je vraag is te lang. Gebruik maximaal 500 tekens.");
+    return;
+  }
   vraagVeld.value = "";
   stuurBericht(tekst);
 });
