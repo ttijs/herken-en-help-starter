@@ -63,6 +63,7 @@ function toonResultaat(label, zekerheid) {
   } else {
     const procent = Math.round(zekerheid * 100);
     labelTekst.textContent = label + " (" + procent + "%)";
+    startGesprek(label);                       // de chatbot begint een gesprek
   }
 }
 

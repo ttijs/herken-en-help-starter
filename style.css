@@ -39,3 +39,45 @@ button {
   font-size: 28px;
   font-weight: bold;
 }
+
+/* Het chatvenster */
+#chat {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 12px;
+  background: white;
+}
+
+#gesprek {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+#gesprek p {
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 80%;
+}
+
+#gesprek .user {
+  background: #00a88f;
+  color: white;
+  margin-left: auto;   /* vragen rechts */
+}
+
+#gesprek .assistant {
+  background: #eef7f5; /* antwoorden links */
+}
+
+#vraag {
+  width: 70%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+}
+
+.melding {
+  font-size: 13px;
+  color: #666;
+}
