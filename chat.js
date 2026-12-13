@@ -50,6 +50,7 @@ vraagVeld.addEventListener("keydown", (event) => {
 async function stuurBericht(tekst) {
   voegToe("user", tekst);
   verstuurKnop.disabled = true;
+  verstuurKnop.textContent = "Even denken...";   // gebruikerstest: laten zien dat de AI bezig is
   try {
     const antwoord = await fetch("chat.php", {
       method: "POST",
@@ -64,4 +65,5 @@ async function stuurBericht(tekst) {
     voegToe("assistant", regelbot(tekst) + " (reserve-antwoord: de AI is nu niet bereikbaar)");
   }
   verstuurKnop.disabled = false;
+  verstuurKnop.textContent = "Verstuur";
 }

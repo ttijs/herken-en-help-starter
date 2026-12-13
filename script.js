@@ -33,6 +33,7 @@ async function startWebcam() {
   const plek = document.querySelector("#webcam");
   plek.innerHTML = "";                      // oude webcam weghalen
   plek.appendChild(webcam.canvas);
+  foto.removeAttribute("src");              // gebruikerstest: oude foto weghalen
   window.requestAnimationFrame(loop);
 }
 
@@ -75,6 +76,7 @@ function fotoGekozen() {
   if (webcamAan) {                         // webcam uitzetten als die aan staat
     webcam.stop();
     webcamAan = false;
+    document.querySelector("#webcam").innerHTML = "";   // gebruikerstest: stilstaand webcambeeld weghalen
   }
   foto.src = URL.createObjectURL(upload.files[0]);
 }
