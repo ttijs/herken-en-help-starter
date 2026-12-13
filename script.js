@@ -51,5 +51,15 @@ function kiesEnToon(resultaten) {
       beste = r;
     }
   }
-  labelTekst.textContent = beste.className;
+  toonResultaat(beste.className, beste.probability);
+}
+
+// Het resultaat tonen, met twijfel
+function toonResultaat(label, zekerheid) {
+  if (zekerheid < 0.7) {
+    labelTekst.textContent = "Ik weet het niet zeker";
+  } else {
+    const procent = Math.round(zekerheid * 100);
+    labelTekst.textContent = label + " (" + procent + "%)";
+  }
 }
