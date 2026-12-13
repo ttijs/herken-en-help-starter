@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #eef7f5;
+  color: #1d3b36;
+}
+
+h1 {
+  color: #00806d;
+}
+
+button {
+  background: #00a88f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#webcam canvas,
+#foto {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 16px;
+  border-radius: 12px;
+}
+
+/* Geen leeg plaatje tonen zolang er geen foto is gekozen */
+#foto:not([src]) {
+  display: none;
+}
+
+#label {
+  font-size: 28px;
+  font-weight: bold;
+}

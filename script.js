@@ -1,6 +1,8 @@
 // Elementen van de pagina ophalen
 const labelTekst = document.querySelector("#label");
 const startKnop = document.querySelector("#start");
+const upload = document.querySelector("#upload");
+const foto = document.querySelector("#foto");
 
 let model;
 let webcam;
@@ -11,7 +13,7 @@ async function laadModel() {
   labelTekst.textContent = "Model laden...";
   try {
     model = await tmImage.load("model/model.json", "model/metadata.json");
-    labelTekst.textContent = "Klaar! Start de webcam.";
+    labelTekst.textContent = "Klaar! Start de webcam of upload een foto.";
   } catch (fout) {
     labelTekst.textContent = "Model niet gevonden. Staan de drie bestanden direct in de map model?";
   }
@@ -63,3 +65,21 @@ function toonResultaat(label, zekerheid) {
     labelTekst.textContent = label + " (" + procent + "%)";
   }
 }
+
+// Een foto uploaden
+upload.addEventListener("change", fotoGekozen);
+
+function fotoGekozen() {
+  if (upload.files.length === 0) return;   // op Annuleren geklikt: geen foto
+  if (webcamAan) {                         // webcam uitzetten als die aan staat
+    webcam.stop();
+    webcamAan = false;
+  }
+  foto.src = URL.createObjectURL(upload.files[0]);
+}
+
+// Pas als de foto geladen is, gaat hij naar het model
+foto.addEventListener("load", async () => {
+  const resultaten = await model.predict(foto);
+  kiesEnToon(resultaten);
+});

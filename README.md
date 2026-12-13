@@ -1,4 +1,4 @@
-# Herken & Help – starterproject
+# Herken & Help – Afvalcoach
 
 Dit is je repo voor de hele module. Je werkt er vier weken in en levert er elke weekopdracht in in.
 
@@ -23,12 +23,21 @@ testrapport.md    vul je in bij weekopdracht 1, en vul je aan bij weekopdracht 2
 2. Open dit project via `localhost` in de browser.
 3. Open bestanden **niet** door erop te dubbelklikken (`file://`). Dan mag de browser je model niet laden en werkt de webcam niet.
 
-## Mijn project
+## Wat doet het?
 
-(Vul dit in bij weekopdracht 2.)
+Mijn AI herkent PMD, papier en restafval op een foto of via de webcam.
+
+## De pagina gebruiken
+
+1. Start de Docker-omgeving.
+2. Open de map van dit project via `localhost` in de browser.
+3. Wacht tot er "Klaar!" staat.
+4. Klik op **Start webcam**, of kies een foto.
+
+## Mijn project
 
 - Onderwerp: Afvalcoach
 - Klassen: PMD, papier, restafval
 - Score model versie 1: 70%
-- Score model versie 2:
-- Twijfelgrens en waarom:
+- Score model versie 2: 85%
+- Twijfelgrens: 0.7, omdat de Afvalcoach bij 0.5 ook mijn hand en mijn etui als PMD herkende, en bij 0.9 ook bij echte verpakkingen ging twijfelen.
